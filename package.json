@@ -18,7 +18,7 @@
     "@types/google-apps-script": "^2.0.8",
     "esbuild": "^0.28.2",
     "esbuild-gas-plugin": "^0.10.0",
-    "lefthook": "^2.0.13",
+    "lefthook": "^2.2.4",
     "typescript": "^5.9.3",
     "vitest": "^5.0.5"
   },
