@@ -20,7 +20,7 @@
     "esbuild-gas-plugin": "^0.10.0",
     "lefthook": "^2.0.13",
     "typescript": "^5.9.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": "24"
